@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# VS Code history
+.history/
+**/.history/
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
